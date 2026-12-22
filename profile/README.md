@@ -2,9 +2,9 @@
 
 **Zero-upload, ad-free developer studios, automation workbenches, and browser utilities.**
 
-AutoMKS is a suite of 16 browser-native web apps built to handle sensitive code, PDFs, spreadsheets, APIs, media, and security tokens **100% locally on your device**. Powered by WebAssembly (WASM), DuckDB-Wasm, Pyodide, FFmpeg WASM, Web Crypto, HTML5 Canvas, and WebRTC, every core workflow runs inside your browser's memory—with no accounts, no paywalls, no watermarks, and no file uploads to AutoMKS servers.
+AutoMKS is a suite of 15 browser-native web apps built to handle sensitive code, PDFs, spreadsheets, APIs, media, and security tokens **100% locally on your device**. Powered by WebAssembly (WASM), DuckDB-Wasm, Pyodide, FFmpeg WASM, Web Crypto, HTML5 Canvas, and WebRTC, every core workflow runs inside your browser's memory—with no accounts, no paywalls, no watermarks, and no file uploads to AutoMKS servers.
 
-[Explore the Hub](https://automks.com/) · [Browse All 16 Apps](https://automks.com/apps/) · [Privacy & Methodology](https://automks.com/methodology/) · [Local Backup & Restore](https://automks.com/backup/) · [Contact](https://automks.com/contact/)
+[Explore the Hub](https://automks.com/) · [Browse All 15 Apps](https://automks.com/apps/) · [Privacy & Methodology](https://automks.com/methodology/) · [Local Backup & Restore](https://automks.com/backup/) · [Contact](https://automks.com/contact/)
 
 ## Why AutoMKS Exists
 
@@ -50,7 +50,7 @@ If you're looking for a free, no-signup, or zero-upload browser alternative for 
 | **Personal Trello boards, Pomofocus, Noisli** | **[AutoMKS Focus](https://focus.automks.com/)** | Local Kanban, Pomodoro timer & ambient audio in one tab |
 | **Wheel of Names, quick tournament brackets** | **[AutoMKS Decide](https://decide.automks.com/)** | Ad-free spin wheels, brackets & polls |
 
-## Full Ecosystem Directory (All 16 Apps)
+## Full Ecosystem Directory (All 15 Apps)
 
 ### Developer & Data
 | App | Best For | Key Capabilities |
@@ -82,14 +82,13 @@ If you're looking for a free, no-signup, or zero-upload browser alternative for 
 | **[AutoMKS Habit](https://habit.automks.com/)** | Personal tracking & freelancing | Habit streaks, time tracking, and instant client PDF invoices |
 | **[AutoMKS Decide](https://decide.automks.com/)** | Quick team & group choices | Spin wheel, tournament brackets, and lightweight polls |
 | **[AutoMKS Arcade](https://arcade.automks.com/)** | Quick offline breaks | 22 lightweight, ad-free browser games that work offline |
-| **[AutoMKS Tube](https://tube.automks.com/)** | Focused video watching | Clean, distraction-free player interface |
 
 ## How Privacy & Local-First Execution Work
 
 - **Zero server uploads for core processing:** Files, spreadsheets, PDFs, source code, and cryptographic keys stay in your browser's RAM. You can verify this in real time using the built-in **Network Monitor** on [automks.com](https://automks.com/) or your browser's DevTools Network tab.
 - **No friction, ever:** No login walls, no trial limits, no watermarks on exported files, and no ad trackers.
 - **Portable by default:** Your settings and workspaces live in your browser and can be exported or restored anytime as portable JSON via [automks.com/backup](https://automks.com/backup/).
-- **Tested before every release:** Every app in the suite runs automated unit tests, SEO/accessibility checks, and responsive browser verification before deployment.
+- **Tested before every release:** Every app in the suite runs automated unit tests, accessibility checks, and responsive browser verification before deployment.
 
 ## Feedback & Suggestions
 
