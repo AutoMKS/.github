@@ -1,10 +1,20 @@
-# AutoMKS
+<p align="center">
+  <a href="https://automks.com/">
+    <img src="./assets/hero-banner.png" alt="AutoMKS — Zero-upload, ad-free developer studios, automation workbenches, and browser utilities" width="100%" />
+  </a>
+</p>
 
-**Zero-upload, ad-free developer studios, automation workbenches, and browser utilities.**
+<p align="center">
+  <a href="https://automks.com/"><strong>Explore the Hub</strong></a> ·
+  <a href="https://automks.com/apps/"><strong>All 15 Apps</strong></a> ·
+  <a href="https://automks.com/methodology/"><strong>Privacy &amp; Methodology</strong></a> ·
+  <a href="https://automks.com/backup/"><strong>Local Backup</strong></a> ·
+  <a href="https://automks.com/contact/"><strong>Contact</strong></a>
+</p>
 
-AutoMKS is a suite of 15 browser-native web apps built to handle sensitive code, PDFs, spreadsheets, APIs, media, and security tokens **100% locally on your device**. Powered by WebAssembly (WASM), DuckDB-Wasm, Pyodide, FFmpeg WASM, Web Crypto, HTML5 Canvas, and WebRTC, every core workflow runs inside your browser's memory—with no accounts, no paywalls, no watermarks, and no file uploads to AutoMKS servers.
+---
 
-[Explore the Hub](https://automks.com/) · [Browse All 15 Apps](https://automks.com/apps/) · [Privacy & Methodology](https://automks.com/methodology/) · [Local Backup & Restore](https://automks.com/backup/) · [Contact](https://automks.com/contact/)
+AutoMKS is a suite of **15 browser-native web apps** built to handle sensitive code, PDFs, spreadsheets, APIs, media, and security tokens **100% locally on your device**. Powered by WebAssembly (WASM), DuckDB-Wasm, Pyodide, FFmpeg WASM, Web Crypto, HTML5 Canvas, and WebRTC, every core workflow runs inside your browser's memory—with no accounts, no paywalls, no watermarks, and no file uploads to AutoMKS servers.
 
 ## Why AutoMKS Exists
 
@@ -14,23 +24,56 @@ AutoMKS brings those tools together into fast, focused browser tabs that respect
 
 ## Flagship Studios
 
-### [AutoMKS Code](https://code.automks.com/) — 21-Language WASM Compiler & Jupyter Notebook
-Write and run Python 3.12, Jupyter Notebooks, PostgreSQL 16, DuckDB, Java 21, Go, C/C++, Bash, R, and live HTML/CSS/JS directly in your browser. Mount local CSV or JSON files into virtual memory, preview web output with 0 ms latency, and export results without spinning up a cloud sandbox.
-
-### [AutoMKS Lab](https://lab.automks.com/) — Serverless API, Cloud & LLM Engineering Lab
-An all-in-one browser workbench for backend, DevOps, and cloud engineers. Convert cURL commands to JavaScript, Python, or PowerShell, test JSONPath and Azure CLI JMESPath queries, inspect HAR network waterfalls, mock HTTP responses, test WebSockets/SSE, and debug webhooks or Docker/CI configs.
-
-### [AutoMKS Data](https://data.automks.com/) — DuckDB-Wasm, Parquet & Python Data Studio
-Query local Parquet, CSV, JSON, and NDJSON files with full DuckDB SQL right in browser RAM. Profile schemas with automatic PII flagging, diff Excel and CSV spreadsheets, explain complex Excel formulas, format SQL across five dialects, and run Pyodide Python scripts without uploading company datasets.
-
-### [AutoMKS PDF](https://pdf.automks.com/) — Zero-Upload PDF Suite & Local OCR
-Merge, split, rotate, compress, watermark, sign, and fill AcroForm PDFs completely offline. Includes a **True Raster Visual Redactor** (flattening pages so masked text cannot be copied or searched) and **Local Browser OCR** powered by Tesseract WASM—built for tax returns, contracts, and internal documents that should never touch a cloud server.
-
-### [AutoMKS Power](https://power.automks.com/) — Power Platform, SharePoint & RPA Studio
-Purpose-built for Microsoft Power Platform and RPA developers. Compose Power Automate WDL expressions interactively, build SharePoint REST and Microsoft Graph OData filters, generate nullable-safe Parse JSON schemas, design Teams Adaptive Cards, test Power Fx, and audit Solution `.zip` packages.
-
-### [AutoMKS Vault](https://sec.automks.com/) — Offline Security & Web Crypto Workbench
-Keep secrets off third-party sites. Decode JWT claims offline, generate Ed25519 and RSA SSH keys, scrub PII and API keys from logs before pasting them into AI tools, encrypt payloads with AES-256-GCM, inspect X.509 SSL certificates and EML SPF/DKIM headers, and debug TOTP 2FA tokens using your browser's native Web Crypto API.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://code.automks.com/">
+        <img src="./assets/preview-code.png" alt="AutoMKS Code — 21-Language WASM Compiler and Jupyter Notebook in Browser" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://code.automks.com/">AutoMKS Code</a></strong> — Run Python 3.12, Jupyter Notebooks, PostgreSQL 16, DuckDB, Java 21, Go, C/C++, Bash, R, and live HTML/CSS/JS locally with mounted virtual CSV/JSON files.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://lab.automks.com/">
+        <img src="./assets/preview-lab.png" alt="AutoMKS Lab — 31 Serverless API, Cloud and LLM Engineering Tools" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://lab.automks.com/">AutoMKS Lab</a></strong> — 31 API, cloud, and DevOps tools: cURL converter, JSONPath &amp; Azure CLI JMESPath, HAR inspector, mock HTTP, WebSocket/SSE, webhooks, and CI/Docker builders.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://data.automks.com/">
+        <img src="./assets/preview-data.png" alt="AutoMKS Data — DuckDB-Wasm, Parquet and Python Data Studio" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://data.automks.com/">AutoMKS Data</a></strong> — Query local Parquet, CSV, JSON, and NDJSON with DuckDB-Wasm SQL, profile schemas with automatic PII flagging, diff Excel/CSV files, and run Pyodide Python.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://pdf.automks.com/">
+        <img src="./assets/preview-pdf.png" alt="AutoMKS PDF — Zero-Upload PDF Suite and Local Tesseract OCR" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://pdf.automks.com/">AutoMKS PDF</a></strong> — Merge, split, rotate, watermark, sign, fill AcroForms, truly redact via rasterization, and run local Tesseract WASM OCR with 0 bytes uploaded.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://power.automks.com/">
+        <img src="./assets/preview-power.png" alt="AutoMKS Power — Power Platform, SharePoint and RPA Studio" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://power.automks.com/">AutoMKS Power</a></strong> — Interactive Power Automate WDL builder, SharePoint/Graph OData filters, nullable Parse JSON schemas, Teams Adaptive Cards, Power Fx tester, and Solution <code>.zip</code> auditor.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://sec.automks.com/">
+        <img src="./assets/preview-vault.png" alt="AutoMKS Vault — 19 Offline Security and Web Crypto Tools" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://sec.automks.com/">AutoMKS Vault</a></strong> — Offline JWT decoder, Ed25519/RSA SSH keys, AI-prompt PII &amp; secret scrubber, AES-256-GCM encryption, X.509 SSL, EML SPF/DKIM, CSP auditor, and TOTP 2FA debugger.
+    </td>
+  </tr>
+</table>
 
 ## Privacy-First Browser Alternatives
 
@@ -88,7 +131,7 @@ If you're looking for a free, no-signup, or zero-upload browser alternative for 
 - **Zero server uploads for core processing:** Files, spreadsheets, PDFs, source code, and cryptographic keys stay in your browser's RAM. You can verify this in real time using the built-in **Network Monitor** on [automks.com](https://automks.com/) or your browser's DevTools Network tab.
 - **No friction, ever:** No login walls, no trial limits, no watermarks on exported files, and no ad trackers.
 - **Portable by default:** Your settings and workspaces live in your browser and can be exported or restored anytime as portable JSON via [automks.com/backup](https://automks.com/backup/).
-- **Tested before every release:** Every app in the suite runs automated unit tests, accessibility checks, and responsive browser verification before deployment.
+- **Tested before every release:** Every app in the suite runs automated unit tests, SEO/accessibility checks, and responsive browser verification before deployment.
 
 ## Feedback & Suggestions
 
